@@ -46,7 +46,7 @@
   "dependencies": {
     "@clerk/clerk-js": "6.40.0",
     "@cortexmemory/sdk": "0.37.0",
-    "convex": "1.47.0"
+    "convex": "1.51.2"
   },
   "devDependencies": {
     "convex-test": "0.0.64",
